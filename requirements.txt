@@ -1,0 +1,6 @@
+# Python packages used by the scripts in py/ (versions the edit was made with in comments).
+# ffmpeg is also required: 6.1.1 was used, built with libx264 and the zscale and tonemap filters.
+numpy                    # 2.5.3
+scipy                    # 1.18.1
+opencv-python-headless   # 5.1.0.95
+Pillow                   # 13.0.0

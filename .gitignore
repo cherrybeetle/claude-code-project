@@ -1,0 +1,33 @@
+# Personal footage, renders and preview images never go into the repository.
+*.mov
+*.MOV
+*.mp4
+*.mkv
+*.heic
+*.HEIC
+*.jpg
+*.jpeg
+*.png
+
+# Local working data: link to the source clips, intermediates, renders, previews
+/src
+/out/
+/preview/
+/work/*
+!/work/align_refs.json
+!/work/track_*.npy
+!/work/scan_stats.json
+!/work/music_meta.json
+
+# Audio: only the finished soundtrack is kept
+/audio/*
+!/audio/music_final.wav
+
+# Fonts: only the two used by the edit and their licence; py/fetch_fonts.py downloads the others
+/fonts/*
+!/fonts/JosefinSans-100.ttf
+!/fonts/JosefinSans-300.ttf
+!/fonts/OFL.txt
+
+__pycache__/
+*.pyc
