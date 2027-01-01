@@ -16,6 +16,7 @@
 | `py/assemble.sh` | 렌더 결과와 음악을 합쳐 MP4로 인코딩 |
 | `py/qa.py`, `py/seq.py`, `py/sheet.py`, `py/check_lock.py`, `py/coverage.py` | 결과를 검사하고 프레임을 모아 보는 도구 |
 | `py/test_*.py`, `py/fetch_fonts.py` | 구도, 색감, 타이틀 글꼴을 고를 때 쓴 실험 스크립트 |
+| `video/NewYear2027_Fireworks_Edit.mp4` | 완성 영상(43.2초, 1080×1920, 음악 포함) |
 | `audio/music_final.wav` | 완성된 음악(43.2초, 48kHz 스테레오) |
 | `work/align_refs.json`, `work/track_*.npy` | 정렬 데이터와 흔들림 보정 데이터 |
 | `work/scan_stats.json`, `work/music_meta.json` | 밝기 분석 결과, 음악의 박자 정보 |
@@ -23,7 +24,7 @@
 
 ## 들어 있지 않은 것
 
-원본 영상, 완성 영상, 중간 렌더 파일, 미리보기 이미지는 저장소에 올리지 않습니다(`.gitignore` 참고).
+원본 영상, 중간 렌더 파일, 미리보기 이미지는 저장소에 올리지 않습니다(`.gitignore` 참고).
 영상을 다시 만들려면 원본 영상 5개(IMG_9272, IMG_9274, IMG_9275, IMG_9278, IMG_9283)가 있어야 합니다.
 
 ## 다시 만드는 방법

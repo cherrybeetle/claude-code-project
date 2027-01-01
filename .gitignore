@@ -1,7 +1,9 @@
-# Personal footage, renders and preview images never go into the repository.
+# Source footage, render intermediates and preview images never go into the repository.
+# The finished video is the one exception.
 *.mov
 *.MOV
 *.mp4
+!/video/NewYear2027_Fireworks_Edit.mp4
 *.mkv
 *.heic
 *.HEIC
